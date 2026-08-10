@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELOW WEST — Official Website</title>
+<meta name="description" content="Official website of ELOW WEST. Music, releases, videos and more.">
+<style>
+:root{--bg:#080808;--card:#111;--text:#f5f5f5;--muted:#a7a7a7;--accent:#ff4d00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+nav{position:fixed;top:0;width:100%;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(8,8,8,.85);backdrop-filter:blur(10px)}
+.logo{font-weight:900;letter-spacing:2px}.logo span{color:var(--accent)}
+nav a{color:#fff;text-decoration:none;margin-left:24px;font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.hero{min-height:100vh;padding:150px 7% 80px;display:flex;align-items:center;background:radial-gradient(circle at 75% 35%,#522000 0,#1b0b04 20%,transparent 48%),linear-gradient(135deg,#090909,#151515)}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:4px;font-size:13px}.hero h1{font-size:clamp(64px,14vw,170px);line-height:.82;margin:22px 0;font-weight:1000;letter-spacing:-7px}.hero h1 span{color:var(--accent)}
+.hero p{max-width:570px;color:#c8c8c8;font-size:18px;line-height:1.6}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:15px 24px;border:1px solid #444;color:#fff;text-decoration:none;font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:1px}.primary{background:var(--accent);border-color:var(--accent)}
+section{padding:95px 7%;border-top:1px solid #202020}.section-title{font-size:42px;margin:0 0 30px;font-weight:950;text-transform:uppercase;letter-spacing:-2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:var(--card);border:1px solid #252525;padding:25px;min-height:170px}.tag{color:var(--accent);font-size:11px;font-weight:900;letter-spacing:2px}.card h3{font-size:25px;margin:12px 0}.card p{color:var(--muted);line-height:1.5}
+.release{display:flex;gap:25px;align-items:center;background:#111;padding:25px;border:1px solid #292929}.cover{width:150px;height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#ff4d00,#160b06);font-size:27px;font-weight:1000;transform:rotate(-3deg)}
+footer{padding:45px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#777;border-top:1px solid #222}footer strong{color:#fff}
+@media(max-width:700px){nav a{display:none}.hero h1{letter-spacing:-4px}.release{align-items:flex-start;flex-direction:column}.cover{width:130px;height:130px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">ELOW <span>WEST</span></div><div><a href="#music">Music</a><a href="#about">About</a><a href="#videos">Videos</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<div class="kicker">OFFICIAL ARTIST WEBSITE</div>
+<h1>ELOW<br><span>WEST</span></h1>
+<p>Music. Energy. No limits. Welcome to the official home of ELOW WEST — new sounds, visuals, releases and the journey.</p>
+<div class="buttons"><a class="btn primary" href="#music">Listen Now</a><a class="btn" href="#contact">Book ELOW WEST</a></div>
+</div>
+</header>
+
+<section id="music">
+<div class="tag">LATEST RELEASE</div><h2 class="section-title">Music</h2>
+<div class="release"><div class="cover">BUKLA</div><div><div class="tag">SINGLE</div><h3>BUKLA</h3><p>Your latest release goes here. Replace this text with your streaming links and release details.</p><div class="buttons"><a class="btn primary" href="#">Spotify</a><a class="btn" href="#">YouTube</a></div></div></div>
+</section>
+
+<section id="about"><div class="tag">THE ARTIST</div><h2 class="section-title">About ELOW WEST</h2>
+<div class="grid"><div class="card"><h3>The Sound</h3><p>Bold rhythms, raw energy and a sound built to move people.</p></div><div class="card"><h3>The Vision</h3><p>Build a unique identity through music, visuals and unforgettable performances.</p></div><div class="card"><h3>The Journey</h3><p>This space can become your full artist story, achievements and upcoming goals.</p></div></div></section>
+
+<section id="videos"><div class="tag">WATCH</div><h2 class="section-title">Videos</h2>
+<div class="grid"><div class="card"><h3>Music Video</h3><p>Add your YouTube video link here.</p><a class="btn" href="#">Watch</a></div><div class="card"><h3>Behind The Scenes</h3><p>Add studio clips, freestyles or behind-the-scenes content.</p><a class="btn" href="#">Watch</a></div></div></section>
+
+<section id="contact"><div class="tag">GET IN TOUCH</div><h2 class="section-title">Contact</h2>
+<div class="card"><h3>Bookings & Collabs</h3><p>For bookings, collaborations and business enquiries, add your email and social links here.</p><div class="buttons"><a class="btn primary" href="mailto:your@email.com">Email</a><a class="btn" href="#">Instagram</a><a class="btn" href="#">TikTok</a></div></div></section>
+
+<footer><div><strong>ELOW WEST</strong> — Official Website</div><div>© 2026 ELOW WEST. All rights reserved.</div></footer>
+</body></html>
